@@ -1,18 +1,43 @@
-# GitHub Repository Bootstrap
+# MobileSensingMesh
+
+Mobile urban-sensing platform that gathers mobility, environmental, and road-condition signals from city vehicles and distributed mobile sensors and turns them into geographically grounded city insights.
+
+MobileSensingMesh is an exploratory urban-sensing concept. It proposes using cameras on vehicles already moving through a city—such as taxis, buses, municipal-service vehicles, ambulances, and operational fleets—to observe potential road and urban incidents, associate observations with location, and provide reviewable information to relevant city organizations.
+
+**Status: DEFER.** This documentation records the product concept and research. It does not authorize implementation, camera installation, public-space video collection, model training, municipal integration, incident notification, or emergency dispatch. No named city, municipality, fleet owner, camera provider, emergency agency, buyer, customer dataset, provider agreement, confirmed pilot, or legal approval is established.
+
+The initial discovery hypothesis is deliberately narrow: one city, one vehicle type, and one incident class. Road damage, flooding, and traffic incidents remain candidate starting points; none is selected. Human confirmation and privacy safeguards are required before any operational alert or response decision.
+
+## Product documentation
+
+- [Product overview](docs/product/overview.md)
+- [Product scope and boundaries](docs/product/scope.md)
+- [Incident, location, privacy, and evidence requirements](docs/product/incident-and-evidence.md)
+- [Data readiness and access requirements](docs/product/data-readiness.md)
+- [Research and reusable references](docs/product/research-landscape.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Product documentation index](docs/product/README.md)
+- [Project positioning and GitHub metadata](docs/project-positioning.md)
+
+## Repository guidance
+
+This repository retains local engineering, security, and agent-recovery guidance. See [AGENTS.md](AGENTS.md), [repository governance](docs/repository-governance.md), [branch naming policy](docs/branch-naming-policy.md), and [commit message policy](docs/commit-message-policy.md) before making changes.
+
+The inherited repository-template and agent-recovery documents describe repository maintenance workflows only. They are not MobileSensingMesh product architecture, and they do not authorize a product implementation.
+
+## Inherited repository template and maintenance baseline
+
+The following sections preserve the repository's inherited engineering, adoption, and governance guidance. They describe repository maintenance conventions, not MobileSensingMesh product functionality.
+
+### Repository template reference
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
 **A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
-
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
-
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
-
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+The inherited baseline describes three repository-maintenance workflows: initialize new repositories, adopt existing repositories through a reviewable assessment, and update explicitly managed shared files from an immutable revision. Those workflows are not MobileSensingMesh product capabilities.
 
 ## Why this exists
 
@@ -47,18 +72,19 @@ This makes recovery independent of an individual agent's memory. A replacement a
 
 ## Product scope
 
-See [project positioning and repository metadata](docs/project-positioning.md) for the product problem, intended audience, evidence-based category positioning, and recommended GitHub About metadata.
+The documented concept is a mobile urban-sensing and incident-intelligence layer that turns authorized observations from moving vehicles and distributed sensors into geographically grounded, reviewable city information.
 
-The product is a **repository template with safe maintenance and repository-native agent recovery**, not a repository fleet manager or autonomous agent runtime.
+- Organize vehicle/device capture provenance, camera and sensor metadata, GPS/time, route and road-segment context, and authorized fleet/city scope.
+- Identify candidate road damage, flooding, traffic incidents, blocked routes, fires, fallen trees, damaged urban equipment, unusual gatherings, and pedestrian hazards.
+- Associate observations with location, direction, time, uncertainty, and an event taxonomy.
+- Group repeated observations of the same potential event so multiple vehicles do not create unreviewed duplicate incidents.
+- Preserve privacy-redaction state and human verification before an incident is treated as confirmed.
+- Present reviewable events to authorized municipal or emergency-response personnel, with acknowledgement and closure status where the receiving organization supports that workflow.
 
-- Each destination repository remains independent and does not need this repository or the Gateway at runtime.
-- Shared updates are limited to explicitly `bootstrap-managed` paths.
-- Project-owned and owner-managed files/settings are preserved.
-- Shared changes are pinned, reviewed in a destination pull request, and validated by that destination's own CI.
-- Agent recovery requires no external database, hosted state server, fleet dashboard, or external queue. GitHub Issues and Actions provide the repository-local state and serialized writer path.
-- A configured Gateway may optionally handle privileged cross-repository operations; it is not the writer or storage layer for the Pending Work snapshot.
+The source concept proposes image analysis, event detection, geolocation, prioritization, and alerts. Privacy masking, duplicate clustering, human confirmation, acknowledgement, dispatch decision, and closure are research-derived controls and workflow requirements—not evidence of an existing integration.
 
-See [the accepted template maintenance architecture](docs/architecture/template-maintenance.md), [existing-repository adoption architecture](docs/architecture/bootstrap-adoption-architecture.md), [adoption program #149](https://github.com/mojtaba-arvin/github-repository-bootstrap/issues/149), and [template maintenance issue #19](https://github.com/mojtaba-arvin/github-repository-bootstrap/issues/19).
+No automatic police/EMS/fire dispatch, traffic-signal control, public accusation, vehicle/driver scoring, biometric identification, face/plate recognition, or continuous identity tracking is included. No citywide coverage, detection accuracy, geolocation precision, response-time improvement, or safety outcome is claimed.
+
 
 ## Create a new repository
 
