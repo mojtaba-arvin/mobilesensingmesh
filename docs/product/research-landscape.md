@@ -30,8 +30,8 @@ No component, framework, or platform is selected by this document. License and m
 - **RDD2022:** 47,420 images and 55,007 road-damage instances from six countries; canonical artifact is recorded CC BY 4.0, while a derived mirror reports CC BY-SA 4.0.
 - **N-RDD2024 v5:** ten road-defect classes and a CC BY 4.0 artifact declaration; useful for pavement-defect evaluation, not event lifecycle or emergency priority.
 - **Mapillary Vistas v2:** 25,000 street-scene images and dense labels; CC BY-NC-SA 4.0, so keep non-commercial unless separately licensed.
-- **CROWD:** very large ordinary-driving corpus with automatic object detections/tracks; structured annotations are reported CC BY 4.0 and code MIT, but underlying YouTube videos are excluded and separately governed. Ordinary-driving pseudo-labels do not establish incident truth.
-- **CrowdRadar:** mobile crowdsensing/edge-risk study with city, image, GPS, and traffic-record inputs; the paper is open, but data are request-only and upstream city/map rights remain separate.
+- **[CROWD](https://crowd-dataset.github.io/):** very large ordinary-driving corpus with automatic object detections/tracks; structured annotations are reported CC BY 4.0 and code MIT, but underlying YouTube videos are excluded and separately governed. Ordinary-driving pseudo-labels do not establish incident truth.
+- **[CrowdRadar](https://doi.org/10.3389/fdata.2025.1440816):** mobile crowdsensing/edge-risk study with city, image, GPS, and traffic-record inputs; the paper is open, but data are request-only and upstream city/map rights remain separate.
 - **UFO:** satellite flood/water masks from 14 events; useful for remote-sensing research, not mobile-camera or real-time flood alerts.
 
 No raw video/image dataset, city sample, or provider data was downloaded. Public benchmarks do not prove local incident prevalence, detection performance, geolocation accuracy, or response outcomes.
